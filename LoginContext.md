@@ -1,2 +1,2 @@
 ## LoginCredentials
-An in-memory database of [LoginCreds]() objects
+An in-memory database of [LoginCreds]() instances.
