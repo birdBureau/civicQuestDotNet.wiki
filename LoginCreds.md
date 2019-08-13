@@ -1,4 +1,4 @@
-A model for login credentials
+A model for login credentials.
 
 ## Properties
 * `long id`
