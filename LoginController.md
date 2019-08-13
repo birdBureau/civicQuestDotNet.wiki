@@ -1,4 +1,3 @@
-# LoginController
 Extends [ControllerBase](), depends on [AuthenticationService]()
 
 ## ToLogin()
