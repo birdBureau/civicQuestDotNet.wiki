@@ -1,1 +1,1 @@
-[Home](/birdBureau/civicQuestDotNet/wiki) | [Web API]() | [Architecture]()
+[Home](/birdBureau/civicQuestDotNet/wiki) | [Web API](/birdBureau/civicQuestDotNet/wiki/Web-API) | [Architecture]()
