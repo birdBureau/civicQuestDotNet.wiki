@@ -9,8 +9,8 @@ The CivicQuest API follows the MVC pattern, implementing models and controllers,
 * [Timesheet](#)
 
 ## Services
-* [AuthenticateService](#)
-* [LoginContext](#)
-* [UserContext](#)
+* [AuthenticateService](/birdBureau/civicQuestDotNet/wiki/AuthenticateService)
+* [LoginContext](/birdBureau/civicQuestDotNet/wiki/LoginContext)
+* [UserContext](/birdBureau/civicQuestDotNet/wiki/UserContext)
 * [TimesheetsService](#)
-* [TimesheetsContext](#)
+* [TimesheetsContext](/birdBureau/civicQuestDotNet/wiki/TimesheetsContext)
