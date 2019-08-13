@@ -1,4 +1,4 @@
-The CivicQuest API follows the MVC pattern, implementing models and controllers, and letting views be implemented however the developer pleases.
+The CivicQuest API follows the MVC pattern, implementing models and controllers, and providing a URI-based interface for views to display data from the models and controllers.
 
 ## Controllers
 * [LoginController](/birdBureau/civicQuestDotNet/wiki/LoginController)
