@@ -6,6 +6,7 @@ The CivicQuest API follows the MVC pattern, implementing models and controllers,
 
 ## Models
 * [LoginCreds](#)
+* [User]()
 * [Timesheet](#)
 
 ## Services
