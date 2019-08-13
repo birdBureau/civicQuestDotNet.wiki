@@ -1,4 +1,4 @@
-Extends [ControllerBase](), depends on [AuthenticationService]()
+Extends [ControllerBase](), depends on [AuthenticateService](/birdBureau/civicQuestDotNet/wiki/AuthenticateService)
 
 ## ToLogin()
 HTTP Method:
